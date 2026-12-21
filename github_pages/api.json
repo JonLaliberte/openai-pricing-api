@@ -2,7 +2,7 @@
   "models": {
     "gpt-6.3-astra": {
       "model": "gpt-6.3-astra",
-      "timestamp": "2026-12-20T16:25:18.126221+00:00",
+      "timestamp": "2026-12-21T20:29:44.267282+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -44,7 +44,7 @@
     },
     "gpt-6.2-sol": {
       "model": "gpt-6.2-sol",
-      "timestamp": "2026-12-20T16:25:18.126276+00:00",
+      "timestamp": "2026-12-21T20:29:44.267326+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -95,7 +95,7 @@
     },
     "gpt-6.1-terra": {
       "model": "gpt-6.1-terra",
-      "timestamp": "2026-12-20T16:25:18.126304+00:00",
+      "timestamp": "2026-12-21T20:29:44.267340+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -137,7 +137,7 @@
     },
     "gpt-6-luna": {
       "model": "gpt-6-luna",
-      "timestamp": "2026-12-20T16:25:18.126326+00:00",
+      "timestamp": "2026-12-21T20:29:44.267352+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -179,7 +179,7 @@
     },
     "gpt-6.2-astra": {
       "model": "gpt-6.2-astra",
-      "timestamp": "2026-12-20T16:25:18.126346+00:00",
+      "timestamp": "2026-12-21T20:29:44.267362+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -230,7 +230,7 @@
     },
     "gpt-6-astra": {
       "model": "gpt-6-astra",
-      "timestamp": "2026-12-20T16:25:18.126365+00:00",
+      "timestamp": "2026-12-21T20:29:44.267371+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -281,7 +281,7 @@
     },
     "gpt-6.1-sol": {
       "model": "gpt-6.1-sol",
-      "timestamp": "2026-12-20T16:25:18.126383+00:00",
+      "timestamp": "2026-12-21T20:29:44.267380+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -332,7 +332,7 @@
     },
     "gpt-6-sol": {
       "model": "gpt-6-sol",
-      "timestamp": "2026-12-20T16:25:18.126410+00:00",
+      "timestamp": "2026-12-21T20:29:44.267398+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -374,7 +374,7 @@
     },
     "gpt-5.6-sol": {
       "model": "gpt-5.6-sol",
-      "timestamp": "2026-12-20T16:25:18.126432+00:00",
+      "timestamp": "2026-12-21T20:29:44.267410+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -416,7 +416,7 @@
     },
     "gpt-5.6-terra": {
       "model": "gpt-5.6-terra",
-      "timestamp": "2026-12-20T16:25:18.126450+00:00",
+      "timestamp": "2026-12-21T20:29:44.267420+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -458,7 +458,7 @@
     },
     "gpt-5.6-luna": {
       "model": "gpt-5.6-luna",
-      "timestamp": "2026-12-20T16:25:18.126468+00:00",
+      "timestamp": "2026-12-21T20:29:44.267429+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -500,7 +500,7 @@
     },
     "gpt-5.5": {
       "model": "gpt-5.5",
-      "timestamp": "2026-12-20T16:25:18.126541+00:00",
+      "timestamp": "2026-12-21T20:29:44.267463+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -538,7 +538,7 @@
     },
     "gpt-5.5-pro": {
       "model": "gpt-5.5-pro",
-      "timestamp": "2026-12-20T16:25:18.126569+00:00",
+      "timestamp": "2026-12-21T20:29:44.267476+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -565,7 +565,7 @@
     },
     "gpt-5.4": {
       "model": "gpt-5.4",
-      "timestamp": "2026-12-20T16:25:18.126589+00:00",
+      "timestamp": "2026-12-21T20:29:44.267486+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -603,7 +603,7 @@
     },
     "gpt-5.4-mini": {
       "model": "gpt-5.4-mini",
-      "timestamp": "2026-12-20T16:25:18.126606+00:00",
+      "timestamp": "2026-12-21T20:29:44.267494+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -641,7 +641,7 @@
     },
     "": {
       "model": "",
-      "timestamp": "2026-12-20T16:25:18.126620+00:00",
+      "timestamp": "2026-12-21T20:29:44.267502+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -678,7 +678,7 @@
     },
     "gpt-5.4-pro": {
       "model": "gpt-5.4-pro",
-      "timestamp": "2026-12-20T16:25:18.126642+00:00",
+      "timestamp": "2026-12-21T20:29:44.267512+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -705,7 +705,7 @@
     },
     "gpt-5.2": {
       "model": "gpt-5.2",
-      "timestamp": "2026-12-20T16:25:18.126657+00:00",
+      "timestamp": "2026-12-21T20:29:44.267520+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -743,7 +743,7 @@
     },
     "gpt-5.2-pro": {
       "model": "gpt-5.2-pro",
-      "timestamp": "2026-12-20T16:25:18.126675+00:00",
+      "timestamp": "2026-12-21T20:29:44.267528+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -770,7 +770,7 @@
     },
     "gpt-image-2.6-sunburst": {
       "model": "gpt-image-2.6-sunburst",
-      "timestamp": "2026-12-20T16:25:18.129136+00:00",
+      "timestamp": "2026-12-21T20:29:44.268730+00:00",
       "tiers": {
         "standard": {
           "category": "image_generation_token",
@@ -833,7 +833,7 @@
     },
     "gpt-image-2.6-flare": {
       "model": "gpt-image-2.6-flare",
-      "timestamp": "2026-12-20T16:25:18.129159+00:00",
+      "timestamp": "2026-12-21T20:29:44.268742+00:00",
       "tiers": {
         "standard": {
           "category": "image_generation_token",
@@ -896,7 +896,7 @@
     },
     "gpt-image-2.5-sunburst": {
       "model": "gpt-image-2.5-sunburst",
-      "timestamp": "2026-12-20T16:25:18.129178+00:00",
+      "timestamp": "2026-12-21T20:29:44.268752+00:00",
       "tiers": {
         "standard": {
           "category": "image_generation_token",
@@ -959,7 +959,7 @@
     },
     "gpt-image-2.5-flare": {
       "model": "gpt-image-2.5-flare",
-      "timestamp": "2026-12-20T16:25:18.129194+00:00",
+      "timestamp": "2026-12-21T20:29:44.268760+00:00",
       "tiers": {
         "standard": {
           "category": "image_generation_token",
@@ -1022,7 +1022,7 @@
     },
     "gpt-image-2": {
       "model": "gpt-image-2",
-      "timestamp": "2026-12-20T16:25:18.129209+00:00",
+      "timestamp": "2026-12-21T20:29:44.268767+00:00",
       "tiers": {
         "standard": {
           "category": "image_generation_token",
@@ -1085,7 +1085,7 @@
     },
     "gpt-realtime-2.1": {
       "model": "gpt-realtime-2.1",
-      "timestamp": "2026-12-20T16:25:18.129951+00:00",
+      "timestamp": "2026-12-21T20:29:44.269113+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -1139,7 +1139,7 @@
     },
     "gpt-realtime-2.1-mini": {
       "model": "gpt-realtime-2.1-mini",
-      "timestamp": "2026-12-20T16:25:18.129976+00:00",
+      "timestamp": "2026-12-21T20:29:44.269125+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -1193,7 +1193,7 @@
     },
     "gpt-realtime-2": {
       "model": "gpt-realtime-2",
-      "timestamp": "2026-12-20T16:25:18.129998+00:00",
+      "timestamp": "2026-12-21T20:29:44.269136+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -1247,7 +1247,7 @@
     },
     "gpt-realtime-1.5": {
       "model": "gpt-realtime-1.5",
-      "timestamp": "2026-12-20T16:25:18.130020+00:00",
+      "timestamp": "2026-12-21T20:29:44.269146+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -1301,7 +1301,7 @@
     },
     "gpt-realtime-mini": {
       "model": "gpt-realtime-mini",
-      "timestamp": "2026-12-20T16:25:18.130040+00:00",
+      "timestamp": "2026-12-21T20:29:44.269157+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -1355,7 +1355,7 @@
     },
     "gpt-realtime": {
       "model": "gpt-realtime",
-      "timestamp": "2026-12-20T16:25:18.130061+00:00",
+      "timestamp": "2026-12-21T20:29:44.269166+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -1409,7 +1409,7 @@
     },
     "gpt-realtime-translate": {
       "model": "gpt-realtime-translate",
-      "timestamp": "2026-12-20T16:25:18.130465+00:00",
+      "timestamp": "2026-12-21T20:29:44.269381+00:00",
       "tiers": {
         "standard": {
           "category": "audio_transcription",
@@ -1427,7 +1427,7 @@
     },
     "gpt-live-transcribe": {
       "model": "gpt-live-transcribe",
-      "timestamp": "2026-12-20T16:25:18.130515+00:00",
+      "timestamp": "2026-12-21T20:29:44.269398+00:00",
       "tiers": {
         "standard": {
           "category": "audio_transcription",
@@ -1445,7 +1445,7 @@
     },
     "gpt-realtime-whisper": {
       "model": "gpt-realtime-whisper",
-      "timestamp": "2026-12-20T16:25:18.130541+00:00",
+      "timestamp": "2026-12-21T20:29:44.269409+00:00",
       "tiers": {
         "standard": {
           "category": "audio_transcription",
@@ -1463,7 +1463,7 @@
     },
     "gpt-transcribe": {
       "model": "gpt-transcribe",
-      "timestamp": "2026-12-20T16:25:18.130564+00:00",
+      "timestamp": "2026-12-21T20:29:44.269421+00:00",
       "tiers": {
         "standard": {
           "category": "audio_transcription",
@@ -1481,7 +1481,7 @@
     },
     "gpt-4o-transcribe": {
       "model": "gpt-4o-transcribe",
-      "timestamp": "2026-12-20T16:25:18.130583+00:00",
+      "timestamp": "2026-12-21T20:29:44.269430+00:00",
       "tiers": {
         "standard": {
           "category": "audio_transcription",
@@ -1499,7 +1499,7 @@
     },
     "gpt-4o-mini-transcribe": {
       "model": "gpt-4o-mini-transcribe",
-      "timestamp": "2026-12-20T16:25:18.130601+00:00",
+      "timestamp": "2026-12-21T20:29:44.269439+00:00",
       "tiers": {
         "standard": {
           "category": "audio_transcription",
@@ -1517,7 +1517,7 @@
     },
     "gpt-4o-transcribe-diarize": {
       "model": "gpt-4o-transcribe-diarize",
-      "timestamp": "2026-12-20T16:25:18.130618+00:00",
+      "timestamp": "2026-12-21T20:29:44.269447+00:00",
       "tiers": {
         "standard": {
           "category": "audio_transcription",
@@ -1535,7 +1535,7 @@
     },
     "whisper": {
       "model": "Whisper",
-      "timestamp": "2026-12-20T16:25:18.130643+00:00",
+      "timestamp": "2026-12-21T20:29:44.269460+00:00",
       "tiers": {
         "standard": {
           "category": "audio_transcription",
@@ -1553,7 +1553,7 @@
     },
     "gpt-audio-1.5": {
       "model": "gpt-audio-1.5",
-      "timestamp": "2026-12-20T16:25:18.130954+00:00",
+      "timestamp": "2026-12-21T20:29:44.269616+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -1593,7 +1593,7 @@
     },
     "gpt-audio-mini": {
       "model": "gpt-audio-mini",
-      "timestamp": "2026-12-20T16:25:18.130978+00:00",
+      "timestamp": "2026-12-21T20:29:44.269628+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -1633,7 +1633,7 @@
     },
     "gpt-audio": {
       "model": "gpt-audio",
-      "timestamp": "2026-12-20T16:25:18.130998+00:00",
+      "timestamp": "2026-12-21T20:29:44.269638+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -1673,7 +1673,7 @@
     },
     "gpt-4o-mini-tts": {
       "model": "gpt-4o-mini-tts",
-      "timestamp": "2026-12-20T16:25:18.131020+00:00",
+      "timestamp": "2026-12-21T20:29:44.269649+00:00",
       "tiers": {
         "standard": {
           "category": "text_to_speech",
@@ -1709,7 +1709,7 @@
     },
     "tts-1": {
       "model": "tts-1",
-      "timestamp": "2026-12-20T16:25:18.131041+00:00",
+      "timestamp": "2026-12-21T20:29:44.269659+00:00",
       "tiers": {
         "standard": {
           "category": "text_to_speech",
@@ -1727,7 +1727,7 @@
     },
     "tts-1-hd": {
       "model": "tts-1-hd",
-      "timestamp": "2026-12-20T16:25:18.131061+00:00",
+      "timestamp": "2026-12-21T20:29:44.269669+00:00",
       "tiers": {
         "standard": {
           "category": "text_to_speech",
@@ -1743,9 +1743,31 @@
       "category": "text_to_speech",
       "price": 30.0
     },
+    "gpt-6.2-cyber": {
+      "model": "gpt-6.2-cyber",
+      "timestamp": "2026-12-21T20:29:44.269822+00:00",
+      "tiers": {
+        "standard": {
+          "category": "language_model",
+          "pricing_type": "per_1m_tokens",
+          "input": 40.0,
+          "output": 200.0,
+          "cached_input": 2.0
+        }
+      },
+      "default_tier": "standard",
+      "available_tiers": [
+        "standard"
+      ],
+      "pricing_type": "per_1m_tokens",
+      "category": "language_model",
+      "input": 40.0,
+      "output": 200.0,
+      "cached_input": 2.0
+    },
     "gpt-6-cyber": {
       "model": "gpt-6-cyber",
-      "timestamp": "2026-12-20T16:25:18.131359+00:00",
+      "timestamp": "2026-12-21T20:29:44.269828+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -1767,7 +1789,7 @@
     },
     "gpt-5.6-cyber": {
       "model": "gpt-5.6-cyber",
-      "timestamp": "2026-12-20T16:25:18.131374+00:00",
+      "timestamp": "2026-12-21T20:29:44.269834+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -1789,7 +1811,7 @@
     },
     "gpt-6-rosalind": {
       "model": "gpt-6-rosalind",
-      "timestamp": "2026-12-20T16:25:18.131402+00:00",
+      "timestamp": "2026-12-21T20:29:44.269848+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -1811,7 +1833,7 @@
     },
     "gpt-rosalind-research": {
       "model": "gpt-rosalind-research",
-      "timestamp": "2026-12-20T16:25:18.131417+00:00",
+      "timestamp": "2026-12-21T20:29:44.269857+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -1833,7 +1855,7 @@
     },
     "gpt-rosalind-discovery": {
       "model": "gpt-rosalind-discovery",
-      "timestamp": "2026-12-20T16:25:18.131432+00:00",
+      "timestamp": "2026-12-21T20:29:44.269864+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -1853,9 +1875,31 @@
       "output": 25.0,
       "cached_input": 0.5
     },
+    "gpt-6.3-astra-law": {
+      "model": "gpt-6.3-astra-law",
+      "timestamp": "2026-12-21T20:29:44.269870+00:00",
+      "tiers": {
+        "standard": {
+          "category": "language_model",
+          "pricing_type": "per_1m_tokens",
+          "input": 8.0,
+          "output": 40.0,
+          "cached_input": 0.4
+        }
+      },
+      "default_tier": "standard",
+      "available_tiers": [
+        "standard"
+      ],
+      "pricing_type": "per_1m_tokens",
+      "category": "language_model",
+      "input": 8.0,
+      "output": 40.0,
+      "cached_input": 0.4
+    },
     "gpt-6.2-astra-law": {
       "model": "gpt-6.2-astra-law",
-      "timestamp": "2026-12-20T16:25:18.131444+00:00",
+      "timestamp": "2026-12-21T20:29:44.269875+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -1877,7 +1921,7 @@
     },
     "gpt-6-astra-law": {
       "model": "gpt-6-astra-law",
-      "timestamp": "2026-12-20T16:25:18.131458+00:00",
+      "timestamp": "2026-12-21T20:29:44.269882+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -1899,7 +1943,7 @@
     },
     "gpt-6.3-astra-healthcare": {
       "model": "gpt-6.3-astra-healthcare",
-      "timestamp": "2026-12-20T16:25:18.131470+00:00",
+      "timestamp": "2026-12-21T20:29:44.269888+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -1929,7 +1973,7 @@
     },
     "gpt-6.2-astra-healthcare": {
       "model": "gpt-6.2-astra-healthcare",
-      "timestamp": "2026-12-20T16:25:18.131480+00:00",
+      "timestamp": "2026-12-21T20:29:44.269893+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -1959,7 +2003,7 @@
     },
     "gpt-6.2-sol-healthcare": {
       "model": "gpt-6.2-sol-healthcare",
-      "timestamp": "2026-12-20T16:25:18.131506+00:00",
+      "timestamp": "2026-12-21T20:29:44.269899+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -1989,7 +2033,7 @@
     },
     "gpt-6-astra-healthcare": {
       "model": "gpt-6-astra-healthcare",
-      "timestamp": "2026-12-20T16:25:18.131521+00:00",
+      "timestamp": "2026-12-21T20:29:44.269906+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -2019,7 +2063,7 @@
     },
     "gpt-6.1-sol-healthcare": {
       "model": "gpt-6.1-sol-healthcare",
-      "timestamp": "2026-12-20T16:25:18.131535+00:00",
+      "timestamp": "2026-12-21T20:29:44.269912+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -2049,7 +2093,7 @@
     },
     "gpt-6.1-terra-healthcare": {
       "model": "gpt-6.1-terra-healthcare",
-      "timestamp": "2026-12-20T16:25:18.131546+00:00",
+      "timestamp": "2026-12-21T20:29:44.269918+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -2079,7 +2123,7 @@
     },
     "gpt-6-luna-healthcare": {
       "model": "gpt-6-luna-healthcare",
-      "timestamp": "2026-12-20T16:25:18.131556+00:00",
+      "timestamp": "2026-12-21T20:29:44.269923+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -2109,7 +2153,7 @@
     },
     "chat-latest": {
       "model": "chat-latest",
-      "timestamp": "2026-12-20T16:25:18.131571+00:00",
+      "timestamp": "2026-12-21T20:29:44.269931+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -2131,7 +2175,7 @@
     },
     "gpt-5-search-api": {
       "model": "gpt-5-search-api",
-      "timestamp": "2026-12-20T16:25:18.131600+00:00",
+      "timestamp": "2026-12-21T20:29:44.269945+00:00",
       "tiers": {
         "standard": {
           "category": "language_model",
@@ -2153,7 +2197,7 @@
     },
     "text-embedding-3-small": {
       "model": "text-embedding-3-small",
-      "timestamp": "2026-12-20T16:25:18.131616+00:00",
+      "timestamp": "2026-12-21T20:29:44.269954+00:00",
       "tiers": {
         "standard": {
           "category": "embeddings",
@@ -2171,7 +2215,7 @@
     },
     "text-embedding-3-large": {
       "model": "text-embedding-3-large",
-      "timestamp": "2026-12-20T16:25:18.131631+00:00",
+      "timestamp": "2026-12-21T20:29:44.269962+00:00",
       "tiers": {
         "standard": {
           "category": "embeddings",
@@ -2189,7 +2233,7 @@
     },
     "text-embedding-ada-002": {
       "model": "text-embedding-ada-002",
-      "timestamp": "2026-12-20T16:25:18.131645+00:00",
+      "timestamp": "2026-12-21T20:29:44.269970+00:00",
       "tiers": {
         "standard": {
           "category": "embeddings",
@@ -2207,7 +2251,7 @@
     },
     "omni-moderation-latest": {
       "model": "omni-moderation-latest",
-      "timestamp": "2026-12-20T16:25:18.131663+00:00",
+      "timestamp": "2026-12-21T20:29:44.269979+00:00",
       "tiers": {
         "standard": {
           "category": "other",
@@ -2224,8 +2268,8 @@
       "input": 0.0
     }
   },
-  "timestamp": "2026-12-20T16:25:18.135115+00:00",
-  "last_updated": "2026-12-20T16:25:18.135115+00:00",
-  "models_count": 64,
+  "timestamp": "2026-12-21T20:29:44.272917+00:00",
+  "last_updated": "2026-12-21T20:29:44.272917+00:00",
+  "models_count": 66,
   "source": "openai_official_pricing_page"
 }
